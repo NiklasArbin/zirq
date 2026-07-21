@@ -1,6 +1,6 @@
 # zirq
 
-Privacy policy for the fasting app, published via GitHub Pages at
+Privacy policy for **Zirq**, the fasting app — published via GitHub Pages at
 https://niklasarbin.github.io/zirq/
 
 The content is generated from the app repo — do not edit `index.html` here;
