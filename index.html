@@ -50,7 +50,7 @@
 </head>
 <body>
 <h1>Privacy policy — Zirq</h1>
-<p><strong>Version 4 · 2026-07-23</strong></p>
+<p><strong>Version 5 · 2026-07-24</strong></p>
 <p>This policy covers <strong>Zirq</strong>, the fasting app (<code>com.southcove.fasting</code>). The short version:
 your data is yours. It lives on your device, optionally backed up to <strong>your own</strong>
 cloud account. We run no servers, and we never see, collect, or share anything.</p>
@@ -63,6 +63,11 @@ progress over time, with the date you assign and an optional angle tag (front/si
 <li><strong>Body weight</strong> — only if you log it: weight entries with their measurement time. If
 you connect Apple Health or Health Connect (optional, off until you turn it on), the
 app also keeps an on-device copy of weight entries imported from there.</li>
+<li><strong>Waist circumference</strong> — only if you log it: waist measurements with their
+measurement time. If you connect Apple Health (optional, off until you turn it on),
+the app also keeps an on-device copy of waist measurements imported from there.
+(Health Connect on Android has no waist measurement type, so no waist data is
+exchanged there.)</li>
 <li><strong>Your name</strong> — only if you enter one, used to personalize greetings and reminders.</li>
 <li><strong>Settings</strong> — your fasting schedule, notification preferences, and appearance choice.</li>
 <li><strong>A random device identifier</strong> — used only to label sync snapshots; it identifies a
@@ -86,15 +91,20 @@ see which account is connected; it never leaves the device.</li>
 <p>On Android, the operating system may also include the app&#39;s local database in
 <strong>Android Auto Backup</strong> to your Google account, so your history survives
 reinstalling. This is standard Android behavior under your Google account&#39;s control.</p>
-<p>If you connect <strong>Apple Health / Health Connect</strong> (optional, off until you turn it on):</p>
+<p>If you connect <strong>Apple Health / Health Connect</strong> (optional, off until you turn it on;
+weight and waist each have their own switch and their own Health permission):</p>
 <ul>
 <li>Weight entries you log in the app are written to Apple Health (iOS) or Health
-Connect (Android) on your device, under those platforms&#39; own privacy controls.</li>
-<li>Weight entries recorded by other apps or devices are read from there and shown in
-the app; a copy stays in the app&#39;s local database so your chart works offline.</li>
-<li>Weight entries you logged <strong>in the app</strong> are included in Backup &amp; sync (if you use
-it). Entries <strong>imported from</strong> Apple Health / Health Connect are never uploaded by
-the app — each device re-reads them from its own Health store.</li>
+Connect (Android) on your device, under those platforms&#39; own privacy controls.
+Waist measurements you log are written to Apple Health on iOS; Health Connect has
+no waist measurement type, so waist is never exchanged on Android.</li>
+<li>Weight entries and waist measurements recorded by other apps or devices are read
+from there and shown in the app; a copy stays in the app&#39;s local database so your
+chart works offline.</li>
+<li>Weight entries and waist measurements you logged <strong>in the app</strong> are included in
+Backup &amp; sync (if you use it). Entries <strong>imported from</strong> Apple Health / Health
+Connect are never uploaded by the app — each device re-reads them from its own
+Health store.</li>
 </ul>
 <p><strong>Progress photos are never uploaded by the app.</strong> They are not part of Backup &amp; sync,
 and on Android they are explicitly excluded from Auto Backup. Like everything the app
@@ -113,6 +123,9 @@ device immediately. Photos exist nowhere else.</li>
 Health Connect removes every imported entry from the app immediately. Entries the
 app wrote to Apple Health / Health Connect are deleted there when you delete them in
 the app; after disconnecting, manage them in the Health app itself.</li>
+<li><strong>Waist circumference:</strong> delete measurements from the waist screen. Disconnecting
+Apple Health removes every imported measurement from the app immediately; the same
+rules as for weight apply.</li>
 <li><strong>Everything on the device:</strong> uninstall the app. (On Android, also delete the
 app&#39;s backup data via your Google account&#39;s backup settings if you don&#39;t want
 Auto Backup to restore it.)</li>
@@ -134,6 +147,11 @@ will show you what changed before anything new leaves your device.</p>
 </tr>
 </thead>
 <tbody><tr>
+<td>5</td>
+<td>2026-07-24</td>
+<td>Added waist circumference tracking. Waist measurements logged in the app join Backup &amp; sync; on iOS, with your permission, the app exchanges waist measurements with Apple Health, and imported measurements stay on-device and are never uploaded. Health Connect has no waist type, so nothing changes on Android beyond the new locally stored measurement.</td>
+</tr>
+<tr>
 <td>4</td>
 <td>2026-07-23</td>
 <td>Added body weight tracking. Weight entries logged in the app join Backup &amp; sync; with your permission the app exchanges weight with Apple Health / Health Connect, and imported entries stay on-device and are never uploaded.</td>
