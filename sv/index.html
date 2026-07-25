@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Integritetspolicy — Zirq</title>
+<style>
+  :root {
+    --bg: #fbfdfd;
+    --text: #1c2b31;
+    --muted: #5b6b72;
+    --border: #d8e2e5;
+    --link: #0b6e7f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101b1f;
+      --text: #e4edef;
+      --muted: #9fb0b6;
+      --border: #2b3a40;
+      --link: #6cc4d4;
+    }
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+  h1 { font-size: 1.7rem; line-height: 1.25; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  a { color: var(--link); }
+  li { margin: 0.35rem 0; }
+  code {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 0.9em;
+  }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { color: var(--muted); font-weight: 600; }
+  .langs { color: var(--muted); font-size: 0.92em; margin-bottom: 1.5rem; }
+</style>
+</head>
+<body>
+<p class="langs"><a href="../">English</a></p>
+<h1>Integritetspolicy — Zirq</h1>
+<p><strong>Version 6 · 2026-07-25</strong></p>
+<p>Den här policyn gäller <strong>Zirq</strong>, fasteappen (<code>com.southcove.fasting</code>). Kort sagt: din data
+är din. Den finns på din enhet och säkerhetskopieras valfritt till <strong>ditt eget</strong>
+molnkonto. Vi driver inga servrar, och vi ser, samlar in eller delar aldrig någonting.</p>
+<h2>Vad appen lagrar</h2>
+<ul>
+<li><strong>Fastehistorik</strong> — start- och sluttider för dina fastor, samt mål och ätfönstrets
+längd för varje fasta.</li>
+<li><strong>Framstegsbilder</strong> — bara om du lägger till dem: bilder du tar eller importerar för
+att följa dina framsteg över tid, med det datum du anger och en valfri vinkeltagg
+(framifrån/från sidan/bakifrån).</li>
+<li><strong>Kroppsvikt</strong> — bara om du loggar den: viktposter med sin mättidpunkt. Om du ansluter
+Apple Hälsa eller Health Connect (valfritt, avstängt tills du slår på det) behåller
+appen även en kopia på enheten av viktposter som importerats därifrån.</li>
+<li><strong>Midjemått</strong> — bara om du loggar dem: midjemått med sin mättidpunkt. Om du ansluter
+Apple Hälsa (valfritt, avstängt tills du slår på det) behåller appen även en kopia på
+enheten av midjemått som importerats därifrån. (Health Connect på Android har ingen
+mätningstyp för midja, så inga midjedata utbyts där.)</li>
+<li><strong>Ditt namn</strong> — bara om du anger ett, används för att personanpassa hälsningar och
+påminnelser.</li>
+<li><strong>Inställningar</strong> — ditt fasteschema, dina notisinställningar och ditt val av utseende.</li>
+<li><strong>En slumpmässig enhetsidentifierare</strong> — används enbart för att märka
+synkroniseringsögonblicksbilder; den identifierar en enhet, inte dig.</li>
+</ul>
+<p>Allt lagras i en lokal databas på din enhet; framstegsbilder lagras som bildfiler i appens
+privata lagringsutrymme.</p>
+<h2>Vart den tar vägen</h2>
+<p><strong>Ingenstans, som standard.</strong> Appen har ingen analys, inga annonser, ingen spårning, ingen
+kraschrapportering och ingen server hos oss att skicka något till.</p>
+<p>Om du ansluter <strong>Säkerhetskopiering &amp; synk</strong> (valfritt, avstängt tills du slår på det):</p>
+<ul>
+<li>På iOS lagras din data i appens <strong>privata iCloud-databas (CloudKit)</strong>, knuten till ditt
+Apple-ID. Vi kan inte läsa den — Apples konstruktion gör den privata databasen
+oåtkomlig för alla utom dig.</li>
+<li>På Android lagras din data som en dold appdatafil i <strong>din Google Drive</strong>, knuten till
+ditt Google-konto. Appen kan bara se sin egen fil, och vi har ingen åtkomst till ditt
+konto. Din Google-kontoadress visas i Inställningar så att du ser vilket konto som är
+anslutet; den lämnar aldrig enheten.</li>
+</ul>
+<p>På Android kan operativsystemet dessutom inkludera appens lokala databas i <strong>Android Auto
+Backup</strong> till ditt Google-konto, så att din historik överlever en ominstallation. Det är
+standardbeteende i Android och styrs av ditt Google-konto.</p>
+<p>Om du ansluter <strong>Apple Hälsa / Health Connect</strong> (valfritt, avstängt tills du slår på det;
+vikt och midja har varsin inställning och varsin behörighet i Hälsa):</p>
+<ul>
+<li>Viktposter du loggar i appen skrivs till Apple Hälsa (iOS) eller Health Connect
+(Android) på din enhet, under de plattformarnas egna integritetsinställningar.
+Midjemått du loggar skrivs till Apple Hälsa på iOS; Health Connect har ingen
+mätningstyp för midja, så midja utbyts aldrig på Android.</li>
+<li>Viktposter och midjemått som registrerats av andra appar eller enheter läses därifrån
+och visas i appen; en kopia stannar i appens lokala databas så att ditt diagram
+fungerar offline.</li>
+<li>Viktposter och midjemått du loggat <strong>i appen</strong> ingår i Säkerhetskopiering &amp; synk (om du
+använder det). Poster som <strong>importerats från</strong> Apple Hälsa / Health Connect laddas
+aldrig upp av appen — varje enhet läser om dem från sitt eget Hälsa-arkiv.</li>
+</ul>
+<p><strong>Framstegsbilder laddas aldrig upp av appen.</strong> De ingår inte i Säkerhetskopiering &amp; synk,
+och på Android är de uttryckligen undantagna från Auto Backup. Precis som allt annat appen
+lagrar kan de ingå i din enhets egen fullständiga säkerhetskopia (till exempel en iCloud-
+eller datorsäkerhetskopia av hela telefonen), som operativsystemet gör under din kontroll.</p>
+<p>Notiser är <strong>lokala</strong>: de schemaläggs på enheten och skickas aldrig via en push-server.</p>
+<h2>Radera din data</h2>
+<ul>
+<li><strong>Molnsäkerhetskopia:</strong> Inställningar → Säkerhetskopiering &amp; synk → <em>Radera
+säkerhetskopia</em> tar bort ögonblicksbilden från din iCloud / Google Drive och stänger av
+synk.</li>
+<li><strong>Framstegsbilder:</strong> öppna en bild och radera den — bildfilen tas bort från enheten
+direkt. Bilderna finns ingen annanstans.</li>
+<li><strong>Ditt namn:</strong> Inställningar → Profil → töm namnfältet.</li>
+<li><strong>Kroppsvikt:</strong> radera poster från viktskärmen. Om du kopplar från Apple Hälsa / Health
+Connect tas alla importerade poster bort från appen direkt. Poster som appen skrivit
+till Apple Hälsa / Health Connect raderas där när du raderar dem i appen; efter
+frånkoppling hanterar du dem i Hälsa-appen.</li>
+<li><strong>Midjemått:</strong> radera mätningar från midjeskärmen. Om du kopplar från Apple Hälsa tas
+alla importerade mätningar bort från appen direkt; samma regler som för vikt gäller.</li>
+<li><strong>Allt på enheten:</strong> avinstallera appen. (På Android bör du även radera appens
+säkerhetskopierade data via ditt Google-kontos inställningar för säkerhetskopiering om
+du inte vill att Auto Backup ska återställa dem.)</li>
+</ul>
+<h2>Vad som skulle få oss att ändra den här policyn</h2>
+<p>Att lägga till analys, kraschrapportering eller en egen server skulle ändra svaren ovan.
+Om det någonsin sker höjs policyns versionsnummer och appen visar dig vad som ändrats
+innan något nytt lämnar din enhet.</p>
+<h2>Kontakt</h2>
+<p>Frågor eller förfrågningar: mejla <a href="mailto:southcove.software@gmail.com">southcove.software@gmail.com</a>.</p>
+<h2>Ändringslogg</h2>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Datum</th>
+<th>Ändringar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td>2026-07-25</td>
+<td>Inga dataändringar. Frågor och förfrågningar går nu till en mejladress i stället för det offentliga ärendespåret.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2026-07-24</td>
+<td>Lade till midjemått. Midjemått som loggas i appen ingår i Säkerhetskopiering &amp; synk; på iOS utbyter appen midjemått med Apple Hälsa om du tillåter det, och importerade mätningar stannar på enheten och laddas aldrig upp. Health Connect har ingen midjetyp, så inget ändras på Android utöver det nya måttet som lagras lokalt.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2026-07-23</td>
+<td>Lade till viktspårning. Viktposter som loggas i appen ingår i Säkerhetskopiering &amp; synk; om du tillåter det utbyter appen vikt med Apple Hälsa / Health Connect, och importerade poster stannar på enheten och laddas aldrig upp.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2026-07-21</td>
+<td>Inga dataändringar. Policyn publiceras nu på <a href="https://niklasarbin.github.io/zirq/">https://niklasarbin.github.io/zirq/</a>, och kontaktadressen flyttades till ett offentligt tillgängligt ärendespår.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2026-07-20</td>
+<td>Lade till framstegsbilder: lagras endast på enheten, synkas eller laddas aldrig upp, undantagna från Android Auto Backup.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2026-07-20</td>
+<td>Ursprunglig policy.</td>
+</tr>
+</tbody></table>
+
+</body>
+</html>
