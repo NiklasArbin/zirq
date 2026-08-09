@@ -52,7 +52,7 @@
 <body>
 <p class="langs"><a href="sv/">Svenska</a></p>
 <h1>Privacy policy — Zirq</h1>
-<p><strong>Version 6 · 2026-07-25</strong></p>
+<p><strong>Version 7 · 2026-08-06</strong></p>
 <p>This policy covers <strong>Zirq</strong>, the fasting app (<code>com.southcove.fasting</code>). The short version:
 your data is yours. It lives on your device, optionally backed up to <strong>your own</strong>
 cloud account. We run no servers, and we never see, collect, or share anything.</p>
@@ -61,7 +61,13 @@ cloud account. We run no servers, and we never see, collect, or share anything.<
 <li><strong>Fasting history</strong> — start and end times of your fasts, the goal and eating-window
 length for each.</li>
 <li><strong>Progress photos</strong> — only if you add them: photos you take or import to track your
-progress over time, with the date you assign and an optional angle tag (front/side/back).</li>
+progress over time, with the date you assign and an optional angle tag (front/side/back).
+On iOS the app can also analyze a photo entirely on your device to power the comparison
+views: it derives a <strong>body outline (silhouette) image</strong> and, alongside it, derived body
+geometry — where the body sits in the frame, the positions of shoulder and hip
+landmarks, and a body-width profile — stored in the app&#39;s local database, along with
+any anchor-point corrections you make to a photo&#39;s comparison. Outlines and this derived
+geometry are stored beside the photos and follow exactly the same rules.</li>
 <li><strong>Body weight</strong> — only if you log it: weight entries with their measurement time. If
 you connect Apple Health or Health Connect (optional, off until you turn it on), the
 app also keeps an on-device copy of weight entries imported from there.</li>
@@ -109,7 +115,8 @@ Connect are never uploaded by the app — each device re-reads them from its own
 Health store.</li>
 </ul>
 <p><strong>Progress photos are never uploaded by the app.</strong> They are not part of Backup &amp; sync,
-and on Android they are explicitly excluded from Auto Backup. Like everything the app
+and on Android they are explicitly excluded from Auto Backup. The same applies to the
+outline images derived from them. Like everything the app
 stores, they can be included in your device&#39;s own full-device backup (e.g. an iCloud or
 computer backup of the whole phone), which the operating system performs under your
 control.</p>
@@ -118,8 +125,9 @@ control.</p>
 <ul>
 <li><strong>Cloud backup:</strong> Settings → Backup &amp; sync → <em>Delete backup</em> removes the snapshot
 from your iCloud / Google Drive and turns sync off.</li>
-<li><strong>Progress photos:</strong> open a photo and delete it — the image file is removed from the
-device immediately. Photos exist nowhere else.</li>
+<li><strong>Progress photos:</strong> open a photo and delete it — the image file, and any outline
+image derived from it, is removed from the device immediately. Photos exist nowhere
+else.</li>
 <li><strong>Your name:</strong> Settings → Profile → clear the name field.</li>
 <li><strong>Body weight:</strong> delete entries from the weight screen. Disconnecting Apple Health /
 Health Connect removes every imported entry from the app immediately. Entries the
@@ -148,6 +156,11 @@ will show you what changed before anything new leaves your device.</p>
 </tr>
 </thead>
 <tbody><tr>
+<td>7</td>
+<td>2026-08-07</td>
+<td>Added the photo comparison views: on iOS the app can analyze a progress photo entirely on the device, deriving a body outline (silhouette) image plus body geometry — the body&#39;s position in the frame, shoulder and hip landmark positions, and a body-width profile, plus any anchor-point corrections you make. Everything is stored locally beside the photos, is never uploaded or synced, is excluded from Android Auto Backup, and is deleted with its photo.</td>
+</tr>
+<tr>
 <td>6</td>
 <td>2026-07-25</td>
 <td>No data changes. Questions and requests now go to an email address instead of the public issue tracker.</td>

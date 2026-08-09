@@ -52,7 +52,7 @@
 <body>
 <p class="langs"><a href="../">English</a></p>
 <h1>Integritetspolicy — Zirq</h1>
-<p><strong>Version 6 · 2026-07-25</strong></p>
+<p><strong>Version 7 · 2026-08-06</strong></p>
 <p>Den här policyn gäller <strong>Zirq</strong>, fasteappen (<code>com.southcove.fasting</code>). Kort sagt: din data
 är din. Den finns på din enhet och säkerhetskopieras valfritt till <strong>ditt eget</strong>
 molnkonto. Vi driver inga servrar, och vi ser, samlar in eller delar aldrig någonting.</p>
@@ -62,7 +62,13 @@ molnkonto. Vi driver inga servrar, och vi ser, samlar in eller delar aldrig någ
 längd för varje fasta.</li>
 <li><strong>Framstegsbilder</strong> — bara om du lägger till dem: bilder du tar eller importerar för
 att följa dina framsteg över tid, med det datum du anger och en valfri vinkeltagg
-(framifrån/från sidan/bakifrån).</li>
+(framifrån/från sidan/bakifrån). På iOS kan appen dessutom analysera en bild helt på
+din enhet för jämförelsevyerna: den tar fram en <strong>kroppskonturbild (siluett)</strong> och
+härledd kroppsgeometri — var kroppen befinner sig i bilden, positioner för axel- och
+höftpunkter samt en kroppsbreddsprofil — som lagras i appens lokala databas,
+tillsammans med eventuella ankarpunktskorrigeringar du gör för en bilds jämförelse.
+Konturbilder och denna geometri lagras tillsammans med bilderna och följer exakt
+samma regler.</li>
 <li><strong>Kroppsvikt</strong> — bara om du loggar den: viktposter med sin mättidpunkt. Om du ansluter
 Apple Hälsa eller Health Connect (valfritt, avstängt tills du slår på det) behåller
 appen även en kopia på enheten av viktposter som importerats därifrån.</li>
@@ -109,7 +115,8 @@ använder det). Poster som <strong>importerats från</strong> Apple Hälsa / Hea
 aldrig upp av appen — varje enhet läser om dem från sitt eget Hälsa-arkiv.</li>
 </ul>
 <p><strong>Framstegsbilder laddas aldrig upp av appen.</strong> De ingår inte i Säkerhetskopiering &amp; synk,
-och på Android är de uttryckligen undantagna från Auto Backup. Precis som allt annat appen
+och på Android är de uttryckligen undantagna från Auto Backup. Detsamma gäller de
+konturbilder som tagits fram ur dem. Precis som allt annat appen
 lagrar kan de ingå i din enhets egen fullständiga säkerhetskopia (till exempel en iCloud-
 eller datorsäkerhetskopia av hela telefonen), som operativsystemet gör under din kontroll.</p>
 <p>Notiser är <strong>lokala</strong>: de schemaläggs på enheten och skickas aldrig via en push-server.</p>
@@ -118,8 +125,9 @@ eller datorsäkerhetskopia av hela telefonen), som operativsystemet gör under d
 <li><strong>Molnsäkerhetskopia:</strong> Inställningar → Säkerhetskopiering &amp; synk → <em>Radera
 säkerhetskopia</em> tar bort ögonblicksbilden från din iCloud / Google Drive och stänger av
 synk.</li>
-<li><strong>Framstegsbilder:</strong> öppna en bild och radera den — bildfilen tas bort från enheten
-direkt. Bilderna finns ingen annanstans.</li>
+<li><strong>Framstegsbilder:</strong> öppna en bild och radera den — bildfilen, och en eventuell
+konturbild som tagits fram ur den, tas bort från enheten direkt. Bilderna finns
+ingen annanstans.</li>
 <li><strong>Ditt namn:</strong> Inställningar → Profil → töm namnfältet.</li>
 <li><strong>Kroppsvikt:</strong> radera poster från viktskärmen. Om du kopplar från Apple Hälsa / Health
 Connect tas alla importerade poster bort från appen direkt. Poster som appen skrivit
@@ -147,6 +155,11 @@ innan något nytt lämnar din enhet.</p>
 </tr>
 </thead>
 <tbody><tr>
+<td>7</td>
+<td>2026-08-07</td>
+<td>Lade till bildjämförelsevyerna: på iOS kan appen analysera en framstegsbild helt på enheten och ta fram en kroppskonturbild (siluett) samt kroppsgeometri — kroppens position i bilden, positioner för axel- och höftpunkter och en kroppsbreddsprofil, plus eventuella ankarpunktskorrigeringar du gör. Allt lagras lokalt tillsammans med bilderna, laddas aldrig upp eller synkas, är undantaget från Android Auto Backup och raderas med sin bild.</td>
+</tr>
+<tr>
 <td>6</td>
 <td>2026-07-25</td>
 <td>Inga dataändringar. Frågor och förfrågningar går nu till en mejladress i stället för det offentliga ärendespåret.</td>
